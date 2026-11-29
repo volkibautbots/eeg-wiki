@@ -10,7 +10,8 @@
     "100 Prozent unabhängige Prüfung durch AG-06 vor interner Freigabe"
   ],
   "input_refs": [
-    "https://docs.google.com/document/d/1tdlA2HF7mLo9IuKU2joFlC2PjHDDlh-5vKc-ANx27IU/edit"
+    "https://docs.google.com/document/d/1tdlA2HF7mLo9IuKU2joFlC2PjHDDlh-5vKc-ANx27IU/edit",
+    "https://github.com/volkibautbots/eeg-wiki/blob/main/docs/pilot-checklist.md"
   ],
   "output_refs": [],
   "version": "0.1",
