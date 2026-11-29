@@ -1,0 +1,99 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Independent review v0.1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "review_id",
+    "agent_id",
+    "package_id",
+    "record_id",
+    "record_version",
+    "reviewed_at",
+    "independent_sources",
+    "checks",
+    "findings",
+    "decision",
+    "escalation_required"
+  ],
+  "properties": {
+    "review_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "package_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "record_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "record_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "agent_id": {
+      "const": "AG-06"
+    },
+    "reviewed_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "independent_sources": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "format": "uri"
+      }
+    },
+    "checks": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "boolean"
+      },
+      "minProperties": 1
+    },
+    "findings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "severity",
+          "expected",
+          "actual",
+          "remediation"
+        ],
+        "properties": {
+          "severity": {
+            "enum": [
+              "minor",
+              "major",
+              "critical"
+            ]
+          },
+          "expected": {
+            "type": "string"
+          },
+          "actual": {
+            "type": "string"
+          },
+          "remediation": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "decision": {
+      "enum": [
+        "bestanden",
+        "Nachbesserung",
+        "nicht bestanden"
+      ]
+    },
+    "escalation_required": {
+      "type": "boolean"
+    }
+  }
+}
