@@ -1,0 +1,22 @@
+{
+  "task_id": "EEG-2004-001",
+  "agent_id": "AG-01",
+  "scope": "EEG 2004: amtliche Ursprungsfassung und relevante Änderungen bis EEG 2009, Schwerpunkt Biogas, Vergütung und Übergangsrecht",
+  "dependencies": [],
+  "acceptance_criteria": [
+    "Amtliche Fundstellen und Originaltexte",
+    "Zeitliche Geltung und Weitergeltung dokumentiert",
+    "Offene Fragen explizit",
+    "100 Prozent unabhängige Prüfung durch AG-06 vor interner Freigabe"
+  ],
+  "input_refs": [
+    "https://docs.google.com/document/d/1tdlA2HF7mLo9IuKU2joFlC2PjHDDlh-5vKc-ANx27IU/edit"
+  ],
+  "output_refs": [],
+  "version": "0.1",
+  "status": "prepared",
+  "review_refs": [],
+  "decision": null,
+  "decision_at": null,
+  "open_issues": []
+}
